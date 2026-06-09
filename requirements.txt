@@ -1,0 +1,10 @@
+openai
+datasets
+requests
+yfinance
+pandas
+python-dotenv
+streamlit
+dotenv
+streamlit
+
